@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "@heroui/styles";
+
+:root {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  
+  /* Custom theme colors - soft and elegant */
+  --background: oklch(0.13 0.01 260);
+  --foreground: oklch(0.95 0.01 260);
+  --surface: oklch(0.17 0.01 260);
+  --surface-secondary: oklch(0.20 0.01 260);
+  --surface-tertiary: oklch(0.23 0.01 260);
+  --border: oklch(0.30 0.01 260);
+  --muted: oklch(0.55 0.01 260);
+  
+  /* Accent colors */
+  --accent: oklch(0.72 0.15 160);
+  --accent-foreground: oklch(0.15 0.01 260);
+  --danger: oklch(0.65 0.2 25);
+  --warning: oklch(0.75 0.15 85);
+  --success: oklch(0.72 0.15 160);
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
