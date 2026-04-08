@@ -21,9 +21,9 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
+        "https://salary-metrics.vercel.app",
         "https://tudominio.com",
         "https://www.tudominio.com",
-        "https://*.vercel.app",  # Para previews de Vercel
     ],
     allow_credentials=True,
     allow_methods=["*"],
